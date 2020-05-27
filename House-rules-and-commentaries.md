@@ -10,4 +10,4 @@
   * focus on blocking line of sight
 
 * Tanks and monsters can shoot out of CC
-  * Meaning `Tank` will likely be a reintroduced keyword
+  * Meaning `TANK` will likely be a reintroduced keyword
