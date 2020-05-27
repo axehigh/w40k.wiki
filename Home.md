@@ -1,4 +1,4 @@
-| [[Movement|Movement Phase]] | [[Psychic|Psychic Phase]] |
+| [[Movement|Movement Phase]] | [[Psychic|Psychic Phase]] | [[Charge Phase|Charge]]
 
 # 9th edition changes
 
