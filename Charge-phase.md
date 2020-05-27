@@ -1,4 +1,12 @@
-Procedure:
+# Keep in mind
+
+* You don't need line of sight to charge
+
+* Only models that can see you can fire overwatch (might be no models)
+
+* Its smart to save some space between your models and the enemy. This means you have more freedom when you pile in later. Might just asweel stop just within 1".
+
+# Procedure:
 
 1. Work units one at at time.
 
