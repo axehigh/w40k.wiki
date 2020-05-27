@@ -6,7 +6,7 @@
 
 * Its smart to save some space between your models and the enemy. This means you have more freedom when you pile in later. Might just asweel stop just within 1".
 
-* `FLY` doesn't help you move vertically of pass obstacles
+* `FLY` doesn't help you move vertically or pass obstacles
 
 # Procedure:
 
