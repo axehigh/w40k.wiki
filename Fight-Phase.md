@@ -21,6 +21,8 @@
   2. Any model within 1" of enemy gets to roll dice to fight.
   3. Consolidate, move upto 3" to bring it closer to each model's nearest enemy unit.
 
+* All models that can fight, must do so
+
 # Typical example
 
 1. Player A selects a unit that charged something succesfully
