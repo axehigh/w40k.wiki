@@ -1,4 +1,4 @@
-| [[Movement|Movement Phase]] | [[Psychic|Psychic Phase]] | [[Charge|Charge Phase]] | [[Fight|Fight Phase]]
+| [[Movement|Movement Phase]] | [[Psychic|Psychic Phase]] | [[Shooting|Shooting Phase]] | [[Charge|Charge Phase]] | [[Fight|Fight Phase]]
 
 # 9th edition changes
 
