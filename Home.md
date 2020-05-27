@@ -1,1 +1,1 @@
-Welcome to the w40k wiki!
+House rules and commentaries for the Axehigh gaming group
