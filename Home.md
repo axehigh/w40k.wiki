@@ -1,3 +1,5 @@
+| [[Movement|Movement Phase]] | [[Psychic|Psychic Phase]] |
+
 # 9th edition changes
 
 * Equal CP for both sides. 
