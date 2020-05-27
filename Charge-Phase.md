@@ -8,6 +8,8 @@
 
 * `FLY` doesn't help you move vertically or pass obstacles
 
+* You can only fight units that you declare charge against (even if other units end up in range). But declaring against more targets, give them overwatch.
+
 # Procedure:
 
 1. Work units one at at time.
