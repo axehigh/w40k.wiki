@@ -30,3 +30,7 @@
 3. All models within 1" of the enemy unit he charged, gets to roll dice.
 4. He inflicts casualties, the other player removes models.
 5. He consolidate moves his models upto 3" to bring them closer to the each model's nearest enemy unit.
+
+# From Rulebook
+
+[[ images/fighting-procedure.png ]]
