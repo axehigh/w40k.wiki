@@ -1,0 +1,13 @@
+# 9th edition changes
+
+* Equal CP for both sides. 
+  * Detachments decreese your CP pool
+  * Missions might boost the CP pool
+
+* Modifiers capped at ±1
+
+* More terrain rules
+  * focus on blocking line of sight
+
+* Tanks and monsters can shoot out of CC
+  * Meaning Tank will likely be a reintroduced keyword
