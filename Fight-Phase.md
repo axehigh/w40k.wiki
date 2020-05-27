@@ -4,13 +4,13 @@
 
 * Players take turn _activating_ units.
 
-* Important: a unit being targeted in CC does not get to fight back until its his turn.
-
-* Models killed in CC do not get to fight back unless having a special rule allowing this.
-
 * Charging units, or units with special rules, always go before other units. This means one player might get to activate many units before the other player.
 
 * Current player goes first if there are ties.
+
+* Important: a unit being targeted in CC does not get to fight back until its his turn.
+
+* Models killed in CC do not get to fight back unless having a special rule allowing this.
 
 * A model might have to pile in towards another unit than the one it charged.
 
