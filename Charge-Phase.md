@@ -23,3 +23,7 @@
 6. Move the rest of your models everywhere you want, but maintain coherency
 
 *A unit is engaged if he has enemy within 1"
+
+# From Rulebook
+
+[[images/charge-procedure.png]]
