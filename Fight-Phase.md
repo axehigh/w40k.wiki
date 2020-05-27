@@ -2,7 +2,7 @@
 
 * Units are _activated_ one at a time. They do everything, including consolidate before moving to the next unit.
 
-* Players take turn _activating_ units.
+* Players take turn activating units.
 
 * Charging units, or units with special rules, always go before other units. This means one player might get to activate many units before the other player.
 
