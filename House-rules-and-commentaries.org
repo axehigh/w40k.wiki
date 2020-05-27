@@ -1,0 +1,10 @@
+* 9th edition changes
+
+1. Equal CP for both sides. 
+  * Detachments decreese your CP pool
+  * Missions might boost the CP pool
+
+2. Modifiers capped at ±1
+
+3. More terrain rules
+  * focus on blocking line of sight
