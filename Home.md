@@ -13,7 +13,12 @@
 * More terrain rules
   * focus on blocking line of sight
 
+* Weapons with random hits now are **Blast**
+  * Means Vehicles/Monsters cannot shoot them when in CC
+  * Means they gets bonuses to 6+ and 11+ model units (higher number of shots)
+
 * Vehicles and monsters can shoot out of CC
+  * Only not with **Blast** weapons
 
 * Overwatch costs 1CP (and can be used once only per phase)
   * Except for Tau
