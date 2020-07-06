@@ -18,6 +18,11 @@
 * Overwatch costs 1CP (and can be used once only per phase)
   * Except for Tau
 
+* Coherency is now 2" to _two_ models in same unit
+  * Was only 2" to _one_ model in 8th (and older)
+  * Applies to units with 6+ models
+  * Otherwise as before
+
 * **Fly** does not let you shoot after falling back
 
 * Flyers (planes) fly off the board and return
@@ -30,3 +35,7 @@
 * Important and complicated Terrain changes
   * Some cause -1 to hit
   * Some block LOS
+
+* Morale
+  * Morale test as before (D6+<models lost>, compare to **Ld**)
+  * If failed, remove one model then roll die for rest of models. On each 1, remove one more.
