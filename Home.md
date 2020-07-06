@@ -3,8 +3,9 @@
 # 9th edition changes
 
 * Equal CP for both sides. 
-  * Detachments decreese your CP pool
+  * Detachments decrease your CP pool
   * Missions might boost the CP pool
+  * You get CP each turn in `Command Phase`
 
 * Modifiers capped at ±1
 
