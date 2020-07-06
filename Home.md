@@ -20,8 +20,10 @@
 
 * Coherency is now 2" to _two_ models in same unit
   * Was only 2" to _one_ model in 8th (and older)
-  * Applies to units with 6+ models
+  * Applies to units with 6+ models. This is very important when putting models on a string.
   * Otherwise as before
+  * Not allowed to move out of coherency whatsoever
+  * End of turn, remove models until coherency
 
 * **Fly** does not let you shoot after falling back
 
